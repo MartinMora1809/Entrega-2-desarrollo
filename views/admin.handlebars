@@ -1,0 +1,55 @@
+{{#if message}}
+  <div id="notification" class="notification {{#if error}}error{{else}}success{{/if}}">
+    {{message}}
+  </div>
+{{/if}}
+
+
+      <div class="container " style="border: 10px; margin-top: 20px;"> 
+        <a class="btn btn-primary" href="crearProducto" style="color: black; font-size: 40px; font-weight: 200;">Crear producto nuevo</a>
+      </div>
+    
+      
+
+  <!-- Productos -->
+  <div class="container">
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    {{#each products}}
+    <div class="col">
+      <div class="card">
+        <div class="card-img-container">
+          <img src="{{this.url}}" class="card-img-top">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">{{this.name}}</h5>
+          <p class="card-text">ID: {{this.id}}</p>
+        </div>
+        <div class="card-footer">
+          <!-- Formulario para editar producto -->
+          <form action="/editarProducto" method="GET">
+            <input type="hidden" name="id" value="{{this.id}}">
+            <button type="submit" class="btn custom-upload-btn btn-lg">Editar</button>
+          </form>
+
+          <!-- Formulario para borrar producto -->
+          <form action="/borrarProducto" method="post" style="display:inline;">
+            <input type="hidden" name="id" value="{{this.id}}">
+            <button type="submit" class="btn btn-danger btn-lg">Borrar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    {{/each}}
+  </div>
+</div>
+
+
+<script>
+  // Espera 3 segundos y luego oculta el mensaje
+  setTimeout(function() {
+    const notification = document.getElementById('notification');
+    if (notification) {
+      notification.style.display = 'none';
+    }
+  }, 5000); 
+</script>

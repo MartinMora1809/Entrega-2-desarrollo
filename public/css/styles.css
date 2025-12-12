@@ -1,0 +1,16 @@
+.container {
+  display: flex;
+}
+
+body {
+  font-family: 'Lobster', cursive; /* Aplica la fuente exótica */
+  color: #00bbfa; /* Color cyan */
+  background-color: #f0f0f0; /* Fondo claro (opcional) */
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 3em; /* Tamaño de fuente grande para el encabezado */
+  text-align: center; /* Centra el texto */
+}

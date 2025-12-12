@@ -1,0 +1,25 @@
+
+  <link rel="stylesheet" href="/css/tests.css"> <!-- El CSS específico para esta vista -->
+
+
+<h1>Tests View</h1>
+
+
+
+{{#each lista}}
+  <p>id: {{this.id}}  </p>
+  <p>name: {{this.name}}  </p>
+  <p>email: {{this.email}}  </p>
+  <p>password: {{this.passwod}}  </p>
+  <p>money: {{this.money}}  </p>
+  
+
+{{/each}}
+
+{{#each products}}
+  <p>id: {{this.id}}  </p>
+  <p>name: {{this.name}}  </p>
+  <p>price: {{this.price}}  </p>
+  <img src={{this.url}} alt="Descripción de la imagen" width="300" height="200">
+
+{{/each}}

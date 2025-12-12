@@ -1,0 +1,39 @@
+<div class="container d-flex justify-content-center align-items-center min-vh-100">
+    <div class="form">
+      {{#if error}}
+    <div class="notification error">DATOS INCORRECTOS</div>
+  {{/if}}
+      
+      <h1 class="mb-4">Login</h1>
+      <form action="/login" method="post"> <!-- Ruta corregida a /login -->
+        <!-- Correo electrónico -->
+        <div class="mb-3">
+          <input type="email" class="form-control" required placeholder="Correo electrónico" id="email" name="email"> <!-- Nombre cambiado a email -->
+        </div>
+
+        <!-- Contraseña -->
+        <div class="mb-3">
+          <input type="password" class="form-control" required placeholder="Contraseña" id="password" name="password"> <!-- Nombre cambiado a password -->
+        </div>
+
+        <!-- Recordarme y Olvidé mi contraseña -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="rememberMe">
+            <label class="form-check-label text-white" for="rememberMe">Recuérdame</label>
+          </div>
+          <a href="#" class="forgot text-white">Olvidaste tu contraseña?</a>
+        </div>
+
+        <!-- Botón de continuar -->
+        <button type="submit" class="btn btn-primary w-100 button button-block">Continuar</button>
+
+        <!-- Registro y Omitir -->
+        <p class="text-center text-white mt-4">
+          No tienes una cuenta? <a href="/registro">Registrarse</a>
+          <br>
+          <a href="/" class="skip">Omitir</a>
+        </p>
+      </form>
+    </div>
+  </div>

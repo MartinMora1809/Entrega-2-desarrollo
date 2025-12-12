@@ -1,0 +1,100 @@
+/* General */
+body {
+  background-color: #1a1a2e; /* Un fondo oscuro para contraste */
+  font-family: 'Comic Sans MS', cursive, sans-serif; /* Fuente divertida */
+  color: #ffffff; /* Texto blanco para resaltar sobre el fondo */
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Título principal */
+h1 {
+  font-size: 3em;
+  color: #ff6347; /* Color tomate para hacer el título vibrante */
+  text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.7); /* Sombra suave para destacar */
+  animation: flicker 1.5s infinite alternate; /* Efecto parpadeo suave */
+}
+
+/* Animación de parpadeo */
+@keyframes flicker {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Párrafos de datos de usuarios */
+p {
+  font-size: 1.2em;
+  margin: 10px 0;
+  padding: 5px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.1); /* Fondo translúcido */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); /* Sombra para darle profundidad */
+  transition: transform 0.3s ease-in-out;
+}
+
+p:hover {
+  transform: scale(1.1); /* Efecto de zoom al pasar el cursor */
+}
+
+/* Imagen de productos */
+img {
+  margin-top: 20px;
+  border: 5px solid #ff6347; /* Bordes brillantes */
+  border-radius: 20px;
+  transition: transform 0.5s ease-in-out, box-shadow 0.5s ease;
+}
+
+img:hover {
+  transform: rotate(5deg) scale(1.1); /* Rotación y zoom al pasar el cursor */
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.6); /* Resplandor al pasar el cursor */
+}
+
+/* Sección de productos */
+#products-section {
+  background-color: #16213e; /* Fondo oscuro */
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+#products-section p {
+  color: #00ffcc; /* Verde brillante para los textos de productos */
+}
+
+#products-section img {
+  width: 250px; /* Tamaño específico de la imagen */
+  height: auto; /* Mantener la proporción */
+}
+
+/* Bordes decorativos en las secciones */
+#lista-section,
+#products-section {
+  border: 2px solid #ffeb3b; /* Borde amarillo brillante */
+  border-radius: 15px;
+  padding: 10px;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+/* Animación de desvanecimiento de entrada */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+#lista-section,
+#products-section {
+  animation: fadeIn 2s ease;
+}

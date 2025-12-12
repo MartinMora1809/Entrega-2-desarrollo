@@ -1,0 +1,45 @@
+
+<h1> funciona? {{error}} </h1>
+<h1> id del producto: {{id}} </h1>
+
+<div class="form">
+  <a href="admin" class="back-button">
+    <span class="back-icon">&larr;</span> Volver
+  </a>
+
+  <h1>Editar producto</h1>
+
+  <!-- Mostrar mensaje de éxito o error sobre el formulario -->
+  {{#if message}}
+    <div class="notification {{#if error}}error{{else}}success{{/if}}">
+      {{message}}
+    </div>
+  {{/if}}
+
+  <form action="/editarproducto" method="post">
+    <!-- Nombre del producto -->
+    <div class="field-wrap">
+      <input type="text" required placeholder="Nombre del producto" name="name" value="{{name}}" />
+    </div>
+
+    <input type="hidden" required placeholder="Nombre del producto" name="id" value="{{id}}" />
+
+    <!-- Precio del producto -->
+    <div class="field-wrap">
+      <input type="number" required placeholder="Precio" name="price" min="0" step="0.01" value={{price}} />
+    </div>
+
+    <!-- Imagen -->
+    <div class="field-wrap">
+      <input type="text" required placeholder="url de imagen" name="image" value="{{url}}"  />
+    </div>
+
+    <!-- Categoría -->
+    <div class="field-wrap">
+      <input type="text" required placeholder="categoría" name="category" value="{{category}}"/>
+    </div>
+
+    <!-- Botón para crear el producto -->
+    <button type="submit" class="button button-block">Editar producto</button>
+  </form>
+</div>

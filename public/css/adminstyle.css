@@ -1,0 +1,644 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+*,
+*:before,
+*:after {
+    box-sizing: border-box;
+}
+
+.notification {
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.notification.success {
+  background-color: #4CAF50; /* Color verde para éxito */
+  color: white;
+}
+
+.notification.error {
+  background-color: #f44336; /* Color rojo para error */
+  color: white;
+}
+
+
+/* Estilo para el formulario principal */
+.form {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Estilo para los campos del formulario */
+.field-wrap {
+  margin-bottom: 20px;
+}
+
+/* Estilo para el selector de producto y el botón de búsqueda */
+.custom-select {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.custom-search-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.custom-search-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Estilo para los botones personalizados */
+.custom-upload-btn, .custom-delete-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.custom-upload-btn:hover, .custom-delete-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Estilo para el botón de guardar cambios */
+.button-block {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 20px;
+  transition: background-color 0.3s;
+}
+
+.button-block:hover {
+  background-color: #218838;
+}
+
+/* Estilo para el enlace de volver */
+.back-button {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #007bff;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.back-button:hover {
+  text-decoration: underline;
+}
+
+
+.custom-card{
+  background: #25293c;
+  padding: 40px;
+  max-width: 600px;
+  margin: 40px auto; /* Esto centra horizontalmente la card */
+  border-radius: 15px;
+  box-shadow: 0 4px 10px 4px rgba(19, 35, 47, .3);
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #000000;
+    color: white;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+.container {
+    margin-top: 20px;
+}
+
+.btn-primary {
+    color: black;
+    font-size: 20px;
+    font-weight: 10;
+}
+
+.custom-upload-btn,
+.custom-delete-btn,
+.button {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    color: black;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.custom-upload-btn {
+    background-color: #12141d;
+    color: #fff;
+    border: 1.2px solid #19c2b7;
+}
+
+.card-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.card-footer .btn {
+  width: 100%;
+  margin-bottom: 0.5rem; /* Espaciado entre botones */
+}
+
+
+.custom-upload-btn:hover {
+    background-color: #19c2b7;
+}
+
+.custom-delete-btn {
+    background-color: #E91E63;
+    margin-left: 5px;
+
+}
+
+.custom-delete-btn:hover {
+    background-color: #af0840;
+}
+
+.button {
+    border: 0;
+    outline: none;
+    border-radius: 10px;
+    padding: 15px 0;
+    text-align:center ;
+    font-size: 25px;
+    font-weight: 500;
+    letter-spacing: 0.07em;
+    background: #1bc5ba;
+    cursor: pointer;
+    color: #000000;
+    transition: all 0.5s ease;
+}
+
+.button:hover,
+.button:focus {
+    background: #0d877f;
+}
+
+.form {
+    background: #25293c;
+    padding: 40px;
+    max-width: 600px;
+    margin: 40px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px 4px rgba(19, 35, 47, .3);
+}
+
+.field-wrap {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    font-weight: 300;
+    margin: 0 0 40px;
+}
+
+input,
+textarea {
+    font-size: 17px;
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 5px 10px;
+    background: none;
+    background-image: none;
+    border: 1px solid #19a49b;
+    color: #fff;
+    border-radius: 6px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+textarea {
+    border: 2px solid #01939c;
+    resize: vertical;
+}
+
+.back-button {
+    text-decoration: none;
+    color: #1bc5ba;
+    transition: 0.5s ease;
+}
+
+.back-button:hover {
+    color: #0d877f;
+}
+
+.carousel-caption {
+    position: absolute;
+    top: 10px;
+    left: 10%;
+    text-align: left;
+    padding: 2rem;
+    color: #fff;
+    width: 33%;
+    z-index: 1;
+}
+
+.card {
+    position: relative;
+    border: none;
+    border-radius: 0;
+    overflow: hidden;
+    background: #000000;
+    transition: transform 0.3s ease;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 300px;
+    max-height: 450px;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 200px;
+    transition: transform 0.3s ease;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: space-between;
+}
+
+.card-footer {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.card-title {
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+    flex: 1;
+}
+
+.card-price {
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+.btn-primary {
+    padding: 0.4rem 0.5rem;
+    font-size: 0.875rem;
+    background-color: #1bc5ba;
+    border: none;
+    width: 100%;
+    font-weight: bold;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #107f78;
+    border-color: #0e7c75;
+}
+
+.btn-sm {
+    color: #000000;
+}
+
+.btn-sm:hover {
+    color: #000;
+}
+
+.custom-card {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #443f55;
+    border: 1px solid #443f55;
+    border-radius: 0.375rem;
+    margin-top: 5px;
+    padding: 8px;
+    text-decoration: none;
+}
+
+.custom-card img,
+.custom-card i {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .carousel-caption {
+        width: 75% !important;
+        bottom: 5%;
+        left: 10%;
+        padding: 0.1rem;
+    }
+
+    .carousel-caption h5 {
+        font-size: 1.5rem;
+    }
+
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+
+    .btn-custom {
+        position: absolute;
+        top: 60%;
+        font-size: 0.6rem;
+        padding: 0.6rem 0.6rem;
+    }
+
+    .carousel-indicators {
+        position: absolute;
+        left: 40%;
+        bottom: 15px;
+        transform: translateX(-50%);
+    }
+
+    .carousel-indicators button {
+        width: 6px;
+        height: 6px;
+    }
+
+    .carousel-inner {
+        padding-bottom: 36px;
+    }
+
+    .carousel-item img {
+        width: 100%;
+        height: 42vh;
+        object-fit: cover;
+        margin: 0;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 5%;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .carousel-control-prev {
+        left: 0;
+    }
+
+    .carousel-control-next {
+        right: 0;
+    }
+}
+
+/* categorías */
+  .navbar-nav .nav-link {
+    color: #ffffff;
+  }
+
+  .navbar-nav .nav-link:hover {
+    color: #1bc5ba;
+  }
+
+  .divider-container {
+    border-left: 1px solid #ffffff;
+    height: 35px;
+    margin: 0 15px;
+    position: relative;
+    top: 3px;
+  }
+
+  /*wallet*/
+  .cardme2 {
+    position: relative;
+    border: none;
+    border-radius: 0;
+    overflow: hidden;
+    background: #000000;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin-right: 5px;
+  }
+
+  .cardbody2 {
+    padding: 0.7rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  /* barra de búsqueda */
+  .search-bar {
+    background-color: #242424;
+
+    color: white;
+    border: 1px solid #1bc5ba;
+
+    display: flex;
+    align-items: center;
+    border-radius: 0.375rem;
+    margin-left: 5px;
+  }
+
+
+  .form-control {
+    border: none;
+    border-radius: 0.375rem 0 0 0.375rem;
+    margin-right: -1px;
+    margin-left: 2px;
+  }
+
+
+  .search-bar .btn {
+    border-radius: 0 0.375rem 0.375rem 0;
+    background-color: #1bc5ba;
+
+    color: white;
+
+    border: none;
+
+  }
+
+  .search-bar .btn i {
+    font-size: 1.2rem;
+  }
+
+  .bg-image {
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+  }
+
+  .btn-custom {
+    background-color: #1bc5ba;
+    color: #000000;
+    border-color: #1bc5ba;
+    border-radius: 50% padding: 10px 20px font-size: 16px;
+
+  }
+
+  .btn-custom:hover {
+    background-color: #119289;
+    color: #000000;
+  }
+
+
+  .custom-btn-size {
+    padding: 8px 9px;
+    font-size: 14px;
+  }
+
+  .search-bar {
+    background-color: #242424;/ color: white;
+    border: 1px solid #1bc5ba;
+    display: flex;
+    align-items: center;
+    border-radius: 0.375rem;
+  }
+
+
+  .search-bar {
+    flex-grow: 1;
+  }
+
+  @media (max-width: 576px) {
+    .d-flex {
+      flex-wrap: nowrap;
+    }
+
+    .card {
+      margin-right: 10px;
+      display: flex;
+      align-items: center;
+    }
+
+    .card-body {
+      margin: 0;
+    }
+  }
+
+  /*perfil*/
+
+  .dropdown-menu a {
+    color: white;
+    text-decoration: none;
+  }
+
+
+  .dropdown-menu a:hover {
+    color: #1bc5ba;
+  }
+
+
+  .dropdown-menu a.active,
+  .dropdown-menu a:focus,
+  .dropdown-menu a:active {
+    background-color: #119289;
+    color: black;
+    outline: none;
+    box-shadow: none;
+  }
+
+  .dropdown-menu {
+    background-color: #1d1d1d;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    display: none;
+    position: absolute;
+    z-index: 1000;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+
+  /*carrito*/
+  .custom-badge {
+    background-color: #1bc5ba;
+    color: white;
+  }
+
+  /*carrusel*/
+
+.carousel {
+  margin: 0;
+}
+
+.carousel-caption {
+  position: absolute;
+  top: 10px;
+  left: 10%;
+  text-align: left;
+  padding: 2rem;
+  color: #fff;
+  width: 33%;
+  z-index: 1;
+}
+
+.carousel-caption h5 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+}
+
+.btn-custom {
+  font-size: 1rem;
+  padding: 1rem 1.3rem;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  margin: 0;
+}

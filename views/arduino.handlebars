@@ -1,0 +1,23 @@
+<div class="row row-cols-2 row-cols-md-5 g-4">
+  {{#each arduino}}
+    <div class="col">
+      <div class="card">
+        <div class="card-img-container">
+          <img src="{{this.url}}" class="card-img-top" alt="{{this.name}}" width="300">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">{{this.name}}</h5>
+        </div>
+        <div class="card-footer">
+          <p class="card-price">${{this.price}}</p>
+          <form action="/addToCart" method="POST">
+            <input type="hidden" name="addToCart" value="{{this.id}}">
+            <input type="hidden" name="addUser" value="{{../userId}}">
+            <input type="hidden" name="quantity" min="1" value="1" class="quantity-input">
+            <button type="submit" class="add-to-cart btn btn-primary btn-sm">Añadir al carrito</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  {{/each}}
+</div>

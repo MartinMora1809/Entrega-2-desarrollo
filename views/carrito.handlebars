@@ -1,0 +1,54 @@
+{{#if message}}
+  <div id="notification" class="notification {{error}}">
+    {{message}}
+  </div>
+{{/if}}
+
+
+<div class="container">
+    <div class="cart">
+        {{#if vacio}}
+        <div class="product-card" data-product-id="{{this.id}}" data-product-price="{{this.price}}">
+            <h1 class="alerta">El carrito está vacío</h1>
+        </div>
+        {{/if}}
+        {{#each productosCarrito}}
+        <div class="product-card" data-product-id="{{this.id}}" data-product-price="{{this.price}}">
+            <img src="{{this.url}}" alt="{{this.name}}">
+            <div class="product-info">
+                <div class="header">
+                    <h2>{{this.name}}</h2>
+                    <p class="price">${{this.price}}</p>
+                    <!-- selector de cantidad -->
+                    <label for="quantity-{{this.id}}">Cantidad:</label>
+                    <div class="col-md-6">
+                        <form action="/updateQuantity" method="POST">
+                        <div class="col-md-4">
+                            <input type="number" id="quantity-{{this.id}}" name="quantity" value="{{this.quantity}}" min="1" >
+                            <input type="hidden" name="productId" value="{{this.id}}">
+                        </div>
+                        </form>
+                        <button type="submit" class="btna">actualizar cantidad</button>
+                    </div>
+                </div>
+                <form action="/remove-from-cart" method="post" style="display: inline;">
+                    <input type="hidden" name="productId" value="{{this.id}}">
+                    <button type="submit" class="btna">Eliminar</button>
+                </form>
+            </div>
+        </div>
+        {{/each}}
+    </div>
+    <div class="summary">
+        <h2><b>Resumen de la Orden</b></h2>
+        <p>Total: <span id="total">${{total}}</span></p>
+        <form action="/purchase" method="POST">
+        <input type="hidden" name="total" value="{{total}}">
+        <button type="submit"><b>Comprar</b></button> 
+        </form>
+       <p>dinero restante: <span id="money">${{money}}</span></p>
+    </div>
+
+    
+</div>
+

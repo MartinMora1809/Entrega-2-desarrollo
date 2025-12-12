@@ -1,0 +1,34 @@
+ <!-- Historial -->
+  <div class="container">
+    <!-- Historial de compras -->
+    <div class="history-card">
+      <h2>Historial de Compras</h2>
+
+      <!-- Tabla de compras -->
+      <table class="history-table">
+        <thead>
+          <tr>
+            <th>Fecha</th>
+            <th>Producto</th>
+            <th>Monto</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each results}}
+          <tr>
+            <td>{{this.fecha}} </td>
+            <td>{{this.nombre}} </td>
+            <td>{{this.total}} </td>
+          </tr>
+          {{/each}}
+        </tbody>
+      </table>
+
+      <!-- Total gastado -->
+      <div class="total-spent">
+        <p>Total gastado en la plataforma: <strong>${{total}} </strong></p>
+        <a href="/Cotizacion" class="button">pdf test </a>
+      </div>
+    </div>
+  </div>
+
